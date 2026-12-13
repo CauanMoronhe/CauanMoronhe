@@ -1,4 +1,4 @@
-# Hi, I'm Cauan Moronhe 👋
+# Hi, I'm Cauan Moronhe
 
 ## About Me
 
@@ -9,9 +9,9 @@ I enjoy building clean, responsive, and functional web interfaces using **React,
 
 Before transitioning into software development, I gained hands-on professional experience in **IT Support**, working with remote troubleshooting, user access management, and system maintenance — which gave me strong problem-solving skills and a user-centered mindset.
 
-- 💻 **Currently focused on:** React, modern JavaScript (ES6+), responsive design, and real-world portfolio projects.
-- 🎯 **Open to:** Front-End / Software Development Internship or Junior Developer opportunities.
-- 🤝 **Looking to collaborate on:** Web development projects and open-source initiatives.
+- **Currently focused on:** React, modern JavaScript (ES6+), responsive design, and real-world portfolio projects.
+- **Open to:** Front-End / Software Development Internship or Junior Developer opportunities.
+- **Looking to collaborate on:** Web development projects and open-source initiatives.
 
 ---
 
@@ -46,4 +46,4 @@ Before transitioning into software development, I gained hands-on professional e
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cauan-moronhe-lopes)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cauantechdev@gmail.com)
 
-Thanks for visiting my profile! 🚀
+Thanks for visiting my profile!
