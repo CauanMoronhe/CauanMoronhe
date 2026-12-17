@@ -41,7 +41,7 @@ Busco minha primeira oportunidade como **Estagiário ou Desenvolvedor Júnior** 
 
 ###  Projetos em Destaque
 
-- **[API REST em Java & Spring Boot](https://github.com/CauanMoronhe/brazilian-zipcode-api-consume)** — Desenvolvimento de API seguindo boas práticas de POO e organização em camadas com Spring Boot.
+- **[API REST em Java & Spring Boot]([https://github.com/CauanMoronhe/brazilian-zipcode-api-consume](https://github.com/CauanMoronhe/scryfall-consume-api.git))** — Desenvolvimento de API seguindo boas práticas de POO e organização em camadas com Spring Boot.
 - **[ULTRA FITNESS NS](https://github.com/CauanMoronhe/ultrafitnessns-website)** — Site institucional responsivo desenvolvido com React e Bootstrap 5, com planos, horários e integração de mapa.
 
 ---
